@@ -173,10 +173,6 @@ export function Hero({ onOpenPlaceholderModal }: HeroProps) {
                       <User className="h-7 w-7" aria-hidden="true" />
                     </div>
                     <p className="text-sm font-medium text-[#E2E8F0]">Amisha Namdev</p>
-                    <p className="max-w-xs text-xs text-[#9BA4B5]">
-                      Add your portrait photo in <code className="font-mono text-[#CBD5E1]">public/assets/</code> and update{' '}
-                      <code className="font-mono text-[#CBD5E1]">portraitImage</code> in <code className="font-mono text-[#CBD5E1]">src/data/portfolioData.ts</code>.
-                    </p>
                   </div>
                 )}
               </div>

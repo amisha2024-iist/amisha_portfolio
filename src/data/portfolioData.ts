@@ -1,3 +1,5 @@
+import amishaPortrait from '../assets/images/amisha-portrait.jpg';
+
 export interface SocialLink {
   label: string;
   url: string;
@@ -61,8 +63,7 @@ export const PORTFOLIO_PROFILE = {
   college: 'Indore Institute of Science and Technology (IIST), Indore',
   currentStanding: '3rd Year, 5th Semester',
   expectedGraduation: '2028',
-  // Replace with your own photo path (e.g. '/assets/amisha-photo.jpg') after placing it in public/assets/
-  portraitImage: '/src/assets/images/amisha_portrait_1795710420229.jpg',
+  portraitImage: amishaPortrait,
   portraitCaption: 'B.Tech CSE · IIST Indore · Class of 2028',
   // Replace with '/Amisha_Namdev_Resume.pdf' once you place your PDF in public/
   customResumePath: '/Amisha_Namdev_Resume.pdf',
